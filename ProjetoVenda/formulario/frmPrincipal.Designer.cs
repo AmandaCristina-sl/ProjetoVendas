@@ -34,6 +34,7 @@
             btnCadastrarProduto = new Button();
             panel2 = new Panel();
             pictureBox1 = new PictureBox();
+            btnRelatorioMensal = new Button();
             btnCadastroVenda = new Button();
             btnPerfilUsuario = new Button();
             btnSair = new Button();
@@ -66,7 +67,7 @@
             btnCadFuncionario.ForeColor = Color.Lavender;
             btnCadFuncionario.Image = Properties.Resources.funcionariosCad;
             btnCadFuncionario.ImageAlign = ContentAlignment.MiddleLeft;
-            btnCadFuncionario.Location = new Point(105, 304);
+            btnCadFuncionario.Location = new Point(105, 298);
             btnCadFuncionario.Name = "btnCadFuncionario";
             btnCadFuncionario.Size = new Size(213, 50);
             btnCadFuncionario.TabIndex = 2;
@@ -99,6 +100,7 @@
             // 
             panel2.BorderStyle = BorderStyle.FixedSingle;
             panel2.Controls.Add(pictureBox1);
+            panel2.Controls.Add(btnRelatorioMensal);
             panel2.Controls.Add(btnCadastroVenda);
             panel2.Controls.Add(btnPerfilUsuario);
             panel2.Controls.Add(btnSair);
@@ -121,6 +123,25 @@
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 6;
             pictureBox1.TabStop = false;
+            // 
+            // btnRelatorioMensal
+            // 
+            btnRelatorioMensal.BackColor = Color.DarkSlateBlue;
+            btnRelatorioMensal.FlatAppearance.BorderColor = Color.FromArgb(128, 128, 255);
+            btnRelatorioMensal.FlatAppearance.BorderSize = 3;
+            btnRelatorioMensal.FlatStyle = FlatStyle.Flat;
+            btnRelatorioMensal.Font = new Font("Franklin Gothic Medium", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnRelatorioMensal.ForeColor = Color.Lavender;
+            btnRelatorioMensal.Image = (Image)resources.GetObject("btnRelatorioMensal.Image");
+            btnRelatorioMensal.ImageAlign = ContentAlignment.MiddleLeft;
+            btnRelatorioMensal.Location = new Point(105, 455);
+            btnRelatorioMensal.Name = "btnRelatorioMensal";
+            btnRelatorioMensal.Size = new Size(213, 50);
+            btnRelatorioMensal.TabIndex = 3;
+            btnRelatorioMensal.Text = "Relatório Mensal";
+            btnRelatorioMensal.TextAlign = ContentAlignment.MiddleRight;
+            btnRelatorioMensal.UseVisualStyleBackColor = false;
+            btnRelatorioMensal.Click += btnRelatorioMensal_Click;
             // 
             // btnCadastroVenda
             // 
@@ -228,5 +249,6 @@
         private Button btnCadastroVenda;
         private Label lblTitulo;
         private PictureBox pictureBox1;
+        private Button btnRelatorioMensal;
     }
 }

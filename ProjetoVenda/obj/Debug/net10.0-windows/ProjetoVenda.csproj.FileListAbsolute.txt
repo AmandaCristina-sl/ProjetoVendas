@@ -51,3 +51,4 @@ C:\Users\amanda.cslopes2\source\repos\ProjetoVenda\ProjetoVenda\bin\Debug\net10.
 C:\Users\amanda.cslopes2\source\repos\ProjetoVenda\ProjetoVenda\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
 C:\Users\amanda.cslopes2\source\repos\ProjetoVenda\ProjetoVenda\bin\Debug\net10.0-windows\Superpower.dll
 C:\Users\amanda.cslopes2\source\repos\ProjetoVenda\ProjetoVenda\bin\Debug\net10.0-windows\.env
+C:\Users\amanda.cslopes2\source\repos\ProjetoVenda\ProjetoVenda\obj\Debug\net10.0-windows\ProjetoVenda.formulario.frmRelatorio.resources

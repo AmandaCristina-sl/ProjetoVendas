@@ -132,46 +132,73 @@ Votorantim/SP - CEP: 00000-00").FontSize(5.5f);
 
 
             conteudo.Column(coluna => {
-                coluna.Item()
+                coluna.Item().PaddingTop(20)
                 .Background(Colors.Purple.Darken1)
+                .Border(0.5f, Colors.Purple.Darken2)
                 .Padding(8)
-                .Border(Colors.Purple.Darken2)
                 .DefaultTextStyle(e => e.FontColor(Colors.White))
                 .Text("Resumo Geral");
 
 
-                coluna.Item().Row(linha => {
+                coluna.Item().Row(linha =>
+                {
                     linha.RelativeItem().Text($"Maior Venda: {maiorVenda.total:C2}");
                     linha.RelativeItem().Text($"Menor Venda: {menorVenda.total:C2}");
                     linha.RelativeItem().Text($"Total de Vendas: {quantidadeDeVendas}");
                 });
-                
+
             });
         }
 
         private void demonstrativo (IContainer conteudo, List<Venda> listaDeVendas)
         {
             decimal totalVendido = listaDeVendas.Sum(venda => venda.total);
+            decimal taxa = 0.04m;
+            decimal imposto = (totalVendido * taxa);
+
+            //CMV - CUSTO DE MERCADORIA VENDIDA
+            decimal custoMercadoriaVendida = 0.24m;
+            decimal custoMercadoria = (custoMercadoriaVendida * totalVendido - totalVendido);
+            
 
             conteudo.Column(coluna =>
             {
-                coluna.Item()
+                coluna.Item().PaddingTop(15)
                 .Background(Colors.Purple.Darken1)
                 .Padding(8)
-                .Border(Colors.Purple.Darken2)
+                .Border(0.5f,Colors.Purple.Darken2)
                 .DefaultTextStyle(e => e.FontColor(Colors.White))
                 .Text("DEMONSTRATIVOS DE VENDAS (DRE)");
 
 
                 coluna.Item().Row(linha =>
                 {
-                    linha.RelativeItem().Text($"Faturamento").FontSize(16);
-                    linha.RelativeItem().Text($"{totalVendido:C2}").AlignRight().FontSize(16);
+                    linha.RelativeItem().Text($"Faturamento").FontSize(16).Bold();
+                    linha.RelativeItem().Text($"{totalVendido:C2}").AlignRight().FontSize(16).Bold();
                 });
-
+                coluna.Item().Row(linha =>
+                {
+                    linha.RelativeItem().Text($" Imposto: {taxa*100}%").FontSize(16);
+                    linha.RelativeItem().Text($"{imposto:C2}").AlignRight().FontSize(16);
+                });
+                coluna.Item().Row(linha =>
+                {
+                    linha.RelativeItem().Text($" Receita Líquida").FontSize(16).Bold();
+                    linha.RelativeItem().Text($"{totalVendido - imposto:C2}").AlignRight().FontSize(16);
+                });
+                coluna.Item().Row(linha =>
+                {
+                    linha.RelativeItem().Text($" Custo de Mercadoria vendida").FontSize(16);
+                    linha.RelativeItem().Text($"{custoMercadoria:C2}").AlignRight().FontSize(16);
+                });
+                coluna.Item().Row(linha =>
+                {
+                    linha.RelativeItem().Text($" Lucro Bruto").FontSize(16).Bold();
+                    linha.RelativeItem().Text($"{(totalVendido - imposto) + custoMercadoria:C2}").AlignRight().FontSize(16);
+                });
             });
         }
-        private void rankFuncionario(IContainer conteudo, List<Venda> listaDeVendas)
+        private void rankFuncionarios(IContainer conteudo, List<Venda> listaDeVendas)
         {
             var funcionarios = listaDeVendas.GroupBy(venda => new {
                 venda.cod_funcionario,
@@ -185,10 +212,10 @@ Votorantim/SP - CEP: 00000-00").FontSize(5.5f);
             }).OrderByDescending(funcionario => funcionario.total).ToList();
 
             conteudo.Column(coluna => {
-                coluna.Item()
+                coluna.Item().PaddingTop(15)
                 .Background(Colors.Purple.Darken1)
                 .Padding(8)
-                .Border(Colors.Purple.Darken2)
+                .Border(0.5f, Colors.Purple.Darken2)
                 .DefaultTextStyle(e => e.FontColor(Colors.White))
                 .Text("RANKING DOS FUNCIONÁRIOS");
 
@@ -204,11 +231,11 @@ Votorantim/SP - CEP: 00000-00").FontSize(5.5f);
                     });
                     tabela.Header(cabecalho => 
                     {
-                        cabecalho.Cell().Text("#");
-                        cabecalho.Cell().Text("cod");
-                        cabecalho.Cell().Text("nome");
-                        cabecalho.Cell().Text("QTD");
-                        cabecalho.Cell().Text("Total").AlignRight();
+                        cabecalho.Cell().Text("#").Italic();
+                        cabecalho.Cell().Text("Cod").Italic();
+                        cabecalho.Cell().Text("Nome").Italic();
+                        cabecalho.Cell().Text("QTD").AlignCenter().Italic();
+                        cabecalho.Cell().Text("Total").AlignRight().Italic();
 
                     });
                     int posicao = 1;
@@ -217,8 +244,79 @@ Votorantim/SP - CEP: 00000-00").FontSize(5.5f);
                         tabela.Cell().Text($"{posicao}°");
                         tabela.Cell().Text($"{funcionario.cod_funcionario}");
                         tabela.Cell().Text($"{funcionario.nome}");
-                        tabela.Cell().Text($"{funcionario.quantidadeDeVendas}");
+                        tabela.Cell().Text($"{funcionario.quantidadeDeVendas}").AlignCenter();
                         tabela.Cell().Text($"{funcionario.total:C2}").AlignRight();
+                        posicao++;
+
+                    }
+                });
+            });
+        }
+        private void rankProdutos(IContainer conteudo, List<Venda> listaDeVendas)
+        {
+            var produtos = listaDeVendas.SelectMany(venda =>
+                venda.itens.Select(item => new 
+                { 
+                    venda = venda,
+                    item = item
+                })
+
+            ).GroupBy(registro => new 
+            {
+                registro.item.cod_produto,
+                registro.item.nomeProduto,
+                registro.item.marcaProduto,
+            }).Select(grupo => new 
+            { 
+                codigo = grupo.Key.cod_produto,
+                nome = grupo.Key.nomeProduto,
+                marca = grupo.Key.marcaProduto,
+                quantidade = grupo.Sum(i => i.item.quantidade),
+                quantidadeVendas = grupo.Select(v => v.venda.cod_venda).Distinct().Count(),
+                totalVendido = grupo.Sum(v => v.item.subTotal)
+            }).OrderByDescending(produto => produto.totalVendido).ToList();
+
+            conteudo.Column(coluna => {
+                coluna.Item().PaddingTop(15)
+                .Background(Colors.Purple.Darken1)
+                .Padding(8)
+                .Border(0.5f,Colors.Purple.Darken2)
+                .DefaultTextStyle(e => e.FontColor(Colors.White))
+                .Text("RANKING DOS PRODUTOS");
+
+
+                coluna.Item().Table(tabela => {
+                    tabela.ColumnsDefinition(coluna =>
+                    {
+                        coluna.ConstantColumn(30);
+                        coluna.ConstantColumn(40);
+                        coluna.RelativeColumn(2);
+                        coluna.RelativeColumn(2);
+                        coluna.ConstantColumn(40);
+                        coluna.ConstantColumn(40);
+                        coluna.RelativeColumn();
+                    });
+                    tabela.Header(cabecalho =>
+                    {
+                        cabecalho.Cell().Text("#").Italic();
+                        cabecalho.Cell().Text("Cod").Italic();
+                        cabecalho.Cell().Text("Nome").Italic();
+                        cabecalho.Cell().Text("Marca").Italic();
+                        cabecalho.Cell().Text("QTD").AlignCenter().Italic();
+                        cabecalho.Cell().Text("Vendas").AlignCenter().Italic();
+                        cabecalho.Cell().Text("Total").AlignRight().Italic();
+
+                    });
+                    int posicao = 1;
+                    foreach (var produto in produtos)
+                    {
+                        tabela.Cell().Text($"{posicao}°");
+                        tabela.Cell().Text($"{produto.codigo}");
+                        tabela.Cell().Text($"{produto.nome}");
+                        tabela.Cell().Text($"{produto.marca}");
+                        tabela.Cell().Text($"{produto.quantidade}").AlignCenter();
+                        tabela.Cell().Text($"{produto.quantidadeVendas}").AlignCenter();
+                        tabela.Cell().Text($"{produto.totalVendido:C2}").AlignRight();
                         posicao++;
 
                     }
@@ -229,9 +327,9 @@ Votorantim/SP - CEP: 00000-00").FontSize(5.5f);
         public Document gerarRelatoioMensal(List<Venda> listaDeVendas)
         {
             DateTime data = DateTime.Now;
-
-            DateTime dataInicial = listaDeVendas.Min(venda => venda.data);
-            DateTime dataFinal = listaDeVendas.Max(venda => venda.data);
+            int quantidadeDeVendas = listaDeVendas.Count();
+            DateTime dataInicial = (quantidadeDeVendas < 1) ? data : listaDeVendas.Min(venda => venda.data);
+            DateTime dataFinal = (quantidadeDeVendas < 1) ? data : listaDeVendas.Max(venda => venda.data);
 
             var documento = Document.Create(conteudo =>
             {
@@ -243,9 +341,9 @@ Votorantim/SP - CEP: 00000-00").FontSize(5.5f);
 
                     pagina.Header().Column(coluna =>
                     {
-                        coluna.Item().Text("Relatório Mensal").AlignCenter().FontSize(18);
-                        coluna.Item().Text("Mercadinho da Cristina");
-                        coluna.Item().Text($"Período: {dataInicial:dd/MM/yyyy} a {dataFinal:dd/MM/yyyy}");
+                        coluna.Item().Text("Relatório Mensal").AlignCenter().FontSize(25).Italic().Bold();
+                        coluna.Item().Text("Mercadinho da Cristina").Bold();
+                        coluna.Item().Text($"Período: {dataInicial:dd/MM/yyyy} a {dataFinal:dd/MM/yyyy}").Italic() ;
                         coluna.Item().LineHorizontal(1f);
 
                     });
@@ -253,14 +351,32 @@ Votorantim/SP - CEP: 00000-00").FontSize(5.5f);
                     //conteúdo principal
                     pagina.Content().Column(coluna =>
                     {
+                        
+                        if (quantidadeDeVendas < 1)
+                        {
+                            coluna.Item().PaddingTop(15)
+                            .Background(Colors.Red.Darken1)
+                            .Padding(10)
+                            .Border(1f, Colors.Red.Darken2)
+                            .DefaultTextStyle(e => e.FontColor(Colors.White))
+                            .Text("NÃO há Regitros de Vendas!!");
+
+                            return;
+                        }
+
                         //resumo
                         coluna.Item().Element(conteudo => resumo(conteudo, listaDeVendas));
 
-                        //ranking funcionario
-                        coluna.Item().Element(conteudo => rankFuncionario(conteudo, listaDeVendas));
+                        ////ranking funcionario
+                        coluna.Item().Element(conteudo => rankFuncionarios(conteudo, listaDeVendas));
 
-                        //demonstrativo
+                        ////ranking produto
+                        coluna.Item().Element(conteudo => rankProdutos(conteudo, listaDeVendas));
+
+                        ////demonstrativo
                         coluna.Item().Element(conteudo => demonstrativo(conteudo, listaDeVendas));
+
+
                     });
 
                     pagina.Footer().Column(coluna =>

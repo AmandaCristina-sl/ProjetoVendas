@@ -14,6 +14,8 @@ namespace ProjetoVenda.formulario
     {
 
         private FuncionarioControle controller;
+        private Relatorio relatorio;
+
 
         public frmPrincipal()
         {
@@ -29,7 +31,8 @@ namespace ProjetoVenda.formulario
             bool adm = controller.usuarioAdministrador();
             if (!adm)
             {
-                this.btnCadFuncionario.Visible = false;
+                this.btnCadFuncionario.Enabled = false;
+                this.btnRelatorioMensal.Enabled = false;
             }
 
             controller = new FuncionarioControle();
@@ -85,6 +88,12 @@ namespace ProjetoVenda.formulario
         private void btnCadastroVenda_Click(object sender, EventArgs e)
         {
             frmCadastroVenda frm = new frmCadastroVenda();
+            exibirFormulario(frm);
+        }
+
+        private void btnRelatorioMensal_Click(object sender, EventArgs e)
+        {
+            frmRelatorio frm = new frmRelatorio();
             exibirFormulario(frm);
         }
     }

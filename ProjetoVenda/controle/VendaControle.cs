@@ -18,6 +18,7 @@ namespace ProjetoVenda.controle
             funcionarioControle = new FuncionarioControle();
             vendaRepositorio = new VendaRepositorio();
 
+
         }
 
         public bool cadastrarVenda(List<Item> itens)
