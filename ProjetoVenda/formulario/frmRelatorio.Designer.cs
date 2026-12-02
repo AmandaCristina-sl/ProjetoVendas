@@ -28,89 +28,164 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmRelatorio));
             txtMes = new TextBox();
-            lblTituloRelatorio = new Label();
-            btnGerarRelatorio = new Button();
             txtAno = new TextBox();
             label1 = new Label();
             label2 = new Label();
+            tbpRelatorio = new TableLayoutPanel();
+            panelAcionarRelatorio = new Panel();
+            btnGerarRelatorio = new Button();
+            panelRelatorio = new Panel();
+            lblTituloRelatorio = new Label();
+            tbpRelatorio.SuspendLayout();
+            panelAcionarRelatorio.SuspendLayout();
+            panelRelatorio.SuspendLayout();
             SuspendLayout();
             // 
             // txtMes
             // 
-            txtMes.Location = new Point(76, 113);
+            txtMes.Anchor = AnchorStyles.Top | AnchorStyles.Bottom;
+            txtMes.Location = new Point(63, 67);
+            txtMes.Margin = new Padding(3, 4, 3, 4);
             txtMes.Name = "txtMes";
-            txtMes.Size = new Size(175, 23);
-            txtMes.TabIndex = 0;
-            // 
-            // lblTituloRelatorio
-            // 
-            lblTituloRelatorio.AutoSize = true;
-            lblTituloRelatorio.Location = new Point(208, 36);
-            lblTituloRelatorio.Name = "lblTituloRelatorio";
-            lblTituloRelatorio.Size = new Size(95, 15);
-            lblTituloRelatorio.TabIndex = 1;
-            lblTituloRelatorio.Text = "Relatório Mensal";
-            // 
-            // btnGerarRelatorio
-            // 
-            btnGerarRelatorio.Location = new Point(185, 166);
-            btnGerarRelatorio.Name = "btnGerarRelatorio";
-            btnGerarRelatorio.Size = new Size(137, 39);
-            btnGerarRelatorio.TabIndex = 2;
-            btnGerarRelatorio.Text = "button1";
-            btnGerarRelatorio.UseVisualStyleBackColor = true;
-            btnGerarRelatorio.Click += btnGerarRelatorio_Click;
+            txtMes.PlaceholderText = "Digite o mês:";
+            txtMes.Size = new Size(199, 27);
+            txtMes.TabIndex = 1;
+            txtMes.TextAlign = HorizontalAlignment.Center;
             // 
             // txtAno
             // 
-            txtAno.Location = new Point(266, 113);
+            txtAno.Anchor = AnchorStyles.Top | AnchorStyles.Bottom;
+            txtAno.Location = new Point(327, 67);
+            txtAno.Margin = new Padding(3, 4, 3, 4);
             txtAno.Name = "txtAno";
-            txtAno.Size = new Size(175, 23);
-            txtAno.TabIndex = 0;
+            txtAno.PlaceholderText = "Digite o ano:";
+            txtAno.Size = new Size(199, 27);
+            txtAno.TabIndex = 2;
+            txtAno.TextAlign = HorizontalAlignment.Center;
             // 
             // label1
             // 
+            label1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom;
             label1.AutoSize = true;
-            label1.Location = new Point(81, 90);
+            label1.Font = new Font("Franklin Gothic Medium", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Location = new Point(63, 40);
             label1.Name = "label1";
-            label1.Size = new Size(104, 15);
+            label1.Size = new Size(45, 23);
             label1.TabIndex = 3;
-            label1.Text = "Digite o Referente:";
+            label1.Text = "Mês:";
             // 
             // label2
             // 
+            label2.Anchor = AnchorStyles.Top | AnchorStyles.Bottom;
             label2.AutoSize = true;
-            label2.Location = new Point(266, 90);
+            label2.Font = new Font("Franklin Gothic Medium", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.Location = new Point(327, 40);
             label2.Name = "label2";
-            label2.Size = new Size(129, 15);
+            label2.Size = new Size(50, 23);
             label2.TabIndex = 3;
-            label2.Text = "Digite o Ano Referente:";
+            label2.Text = "Ano :";
+            // 
+            // tbpRelatorio
+            // 
+            tbpRelatorio.ColumnCount = 1;
+            tbpRelatorio.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
+            tbpRelatorio.Controls.Add(panelAcionarRelatorio, 0, 1);
+            tbpRelatorio.Controls.Add(panelRelatorio, 0, 0);
+            tbpRelatorio.Dock = DockStyle.Fill;
+            tbpRelatorio.Location = new Point(0, 0);
+            tbpRelatorio.Name = "tbpRelatorio";
+            tbpRelatorio.RowCount = 2;
+            tbpRelatorio.RowStyles.Add(new RowStyle(SizeType.Absolute, 180F));
+            tbpRelatorio.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
+            tbpRelatorio.Size = new Size(588, 462);
+            tbpRelatorio.TabIndex = 4;
+            // 
+            // panelAcionarRelatorio
+            // 
+            panelAcionarRelatorio.Controls.Add(btnGerarRelatorio);
+            panelAcionarRelatorio.Controls.Add(label1);
+            panelAcionarRelatorio.Controls.Add(label2);
+            panelAcionarRelatorio.Controls.Add(txtAno);
+            panelAcionarRelatorio.Controls.Add(txtMes);
+            panelAcionarRelatorio.Dock = DockStyle.Fill;
+            panelAcionarRelatorio.Location = new Point(3, 183);
+            panelAcionarRelatorio.Name = "panelAcionarRelatorio";
+            panelAcionarRelatorio.Size = new Size(582, 276);
+            panelAcionarRelatorio.TabIndex = 0;
+            // 
+            // btnGerarRelatorio
+            // 
+            btnGerarRelatorio.Anchor = AnchorStyles.Top | AnchorStyles.Bottom;
+            btnGerarRelatorio.BackColor = Color.DarkSlateBlue;
+            btnGerarRelatorio.FlatAppearance.BorderColor = Color.MediumSlateBlue;
+            btnGerarRelatorio.FlatAppearance.BorderSize = 3;
+            btnGerarRelatorio.FlatStyle = FlatStyle.Flat;
+            btnGerarRelatorio.Font = new Font("Franklin Gothic Medium", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnGerarRelatorio.ForeColor = Color.Lavender;
+            btnGerarRelatorio.Image = (Image)resources.GetObject("btnGerarRelatorio.Image");
+            btnGerarRelatorio.ImageAlign = ContentAlignment.MiddleLeft;
+            btnGerarRelatorio.Location = new Point(157, 139);
+            btnGerarRelatorio.Name = "btnGerarRelatorio";
+            btnGerarRelatorio.Size = new Size(262, 80);
+            btnGerarRelatorio.TabIndex = 3;
+            btnGerarRelatorio.Text = "Gerar Relatório";
+            btnGerarRelatorio.TextAlign = ContentAlignment.MiddleRight;
+            btnGerarRelatorio.UseVisualStyleBackColor = false;
+            btnGerarRelatorio.Click += btnGerarRelatorio_Click;
+            // 
+            // panelRelatorio
+            // 
+            panelRelatorio.Controls.Add(lblTituloRelatorio);
+            panelRelatorio.Dock = DockStyle.Fill;
+            panelRelatorio.Location = new Point(3, 3);
+            panelRelatorio.Name = "panelRelatorio";
+            panelRelatorio.Size = new Size(582, 174);
+            panelRelatorio.TabIndex = 1;
+            // 
+            // lblTituloRelatorio
+            // 
+            lblTituloRelatorio.Anchor = AnchorStyles.Top | AnchorStyles.Bottom;
+            lblTituloRelatorio.BackColor = Color.DarkSlateBlue;
+            lblTituloRelatorio.Font = new Font("Franklin Gothic Demi", 23F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblTituloRelatorio.ForeColor = Color.White;
+            lblTituloRelatorio.Image = (Image)resources.GetObject("lblTituloRelatorio.Image");
+            lblTituloRelatorio.ImageAlign = ContentAlignment.MiddleLeft;
+            lblTituloRelatorio.Location = new Point(12, 53);
+            lblTituloRelatorio.Name = "lblTituloRelatorio";
+            lblTituloRelatorio.Size = new Size(558, 75);
+            lblTituloRelatorio.TabIndex = 0;
+            lblTituloRelatorio.Text = "Digite o Período Desejado:";
+            lblTituloRelatorio.TextAlign = ContentAlignment.MiddleRight;
             // 
             // frmRelatorio
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(509, 314);
-            Controls.Add(label2);
-            Controls.Add(label1);
-            Controls.Add(btnGerarRelatorio);
-            Controls.Add(lblTituloRelatorio);
-            Controls.Add(txtAno);
-            Controls.Add(txtMes);
+            BackColor = Color.Lavender;
+            ClientSize = new Size(588, 462);
+            Controls.Add(tbpRelatorio);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "frmRelatorio";
-            Text = "frmRelatorio";
+            Text = "Relatório Mensal";
+            tbpRelatorio.ResumeLayout(false);
+            panelAcionarRelatorio.ResumeLayout(false);
+            panelAcionarRelatorio.PerformLayout();
+            panelRelatorio.ResumeLayout(false);
             ResumeLayout(false);
-            PerformLayout();
         }
 
         #endregion
 
         private TextBox txtMes;
-        private Label lblTituloRelatorio;
-        private Button btnGerarRelatorio;
         private TextBox txtAno;
         private Label label1;
         private Label label2;
+        private TableLayoutPanel tbpRelatorio;
+        private Panel panelAcionarRelatorio;
+        private Panel panelRelatorio;
+        private Label lblTituloRelatorio;
+        private Button btnGerarRelatorio;
     }
 }

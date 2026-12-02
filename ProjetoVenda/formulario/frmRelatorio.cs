@@ -38,7 +38,7 @@ namespace ProjetoVenda.formulario
             {
                 MessageBox.Show("Data Inválida");
             }
-            
+
         }
     }
 }

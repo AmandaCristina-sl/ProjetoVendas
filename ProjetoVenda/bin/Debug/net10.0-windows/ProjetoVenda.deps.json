@@ -10,7 +10,7 @@
         "dependencies": {
           "BCrypt.Net-Next": "4.2.0",
           "DotNetEnv": "3.2.0",
-          "MySqlConnector": "2.6.2",
+          "MySqlConnector": "3.0.0",
           "QuestPDF": "2026.9.2"
         },
         "runtime": {
@@ -21,7 +21,8 @@
         "runtime": {
           "lib/net10.0/BCrypt-Net-Next.dll": {
             "assemblyVersion": "4.2.0.0",
-            "fileVersion": "4.2.0.0"
+            "fileVersion": "4.2.0.0",
+            "localPath": "BCrypt-Net-Next.dll"
           }
         }
       },
@@ -34,7 +35,8 @@
         "runtime": {
           "lib/netstandard2.0/DotNetEnv.dll": {
             "assemblyVersion": "3.2.0.0",
-            "fileVersion": "3.2.0.0"
+            "fileVersion": "3.2.0.0",
+            "localPath": "DotNetEnv.dll"
           }
         }
       },
@@ -45,7 +47,8 @@
         "runtime": {
           "lib/netstandard1.1/Microsoft.Extensions.Configuration.dll": {
             "assemblyVersion": "1.1.2.0",
-            "fileVersion": "1.1.2.30427"
+            "fileVersion": "1.1.2.30427",
+            "localPath": "Microsoft.Extensions.Configuration.dll"
           }
         }
       },
@@ -56,26 +59,29 @@
         "runtime": {
           "lib/netstandard1.0/Microsoft.Extensions.Configuration.Abstractions.dll": {
             "assemblyVersion": "1.1.2.0",
-            "fileVersion": "1.1.2.30427"
+            "fileVersion": "1.1.2.30427",
+            "localPath": "Microsoft.Extensions.Configuration.Abstractions.dll"
           }
         }
       },
-      "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.15": {
         "runtime": {
-          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610"
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008",
+            "localPath": "Microsoft.Extensions.DependencyInjection.Abstractions.dll"
           }
         }
       },
-      "Microsoft.Extensions.Logging.Abstractions/8.0.2": {
+      "Microsoft.Extensions.Logging.Abstractions/10.0.15": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.15"
         },
         "runtime": {
-          "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610"
+          "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008",
+            "localPath": "Microsoft.Extensions.Logging.Abstractions.dll"
           }
         }
       },
@@ -83,19 +89,21 @@
         "runtime": {
           "lib/netstandard1.0/Microsoft.Extensions.Primitives.dll": {
             "assemblyVersion": "1.1.1.0",
-            "fileVersion": "1.1.1.30427"
+            "fileVersion": "1.1.1.30427",
+            "localPath": "Microsoft.Extensions.Primitives.dll"
           }
         }
       },
-      "MySqlConnector/2.6.2": {
+      "MySqlConnector/3.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
-          "Microsoft.Extensions.Logging.Abstractions": "8.0.2"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.15",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.15"
         },
         "runtime": {
           "lib/net10.0/MySqlConnector.dll": {
-            "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.6.2.0"
+            "assemblyVersion": "3.0.0.0",
+            "fileVersion": "3.0.0.0",
+            "localPath": "MySqlConnector.dll"
           }
         }
       },
@@ -103,89 +111,106 @@
         "runtime": {
           "lib/net10.0/QuestPDF.dll": {
             "assemblyVersion": "2026.9.2.0",
-            "fileVersion": "2026.9.2.0"
+            "fileVersion": "2026.9.2.0",
+            "localPath": "QuestPDF.dll"
           }
         },
         "runtimeTargets": {
           "runtimes/linux-arm64/native/libquestpdf_qpdf.so": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-arm64/native/libquestpdf_qpdf.so"
           },
           "runtimes/linux-arm64/native/libquestpdf_skia.so": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-arm64/native/libquestpdf_skia.so"
           },
           "runtimes/linux-musl-x64/native/libquestpdf_qpdf.so": {
             "rid": "linux-musl-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-musl-x64/native/libquestpdf_qpdf.so"
           },
           "runtimes/linux-musl-x64/native/libquestpdf_skia.so": {
             "rid": "linux-musl-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-musl-x64/native/libquestpdf_skia.so"
           },
           "runtimes/linux-x64/native/libquestpdf_qpdf.so": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-x64/native/libquestpdf_qpdf.so"
           },
           "runtimes/linux-x64/native/libquestpdf_skia.so": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-x64/native/libquestpdf_skia.so"
           },
           "runtimes/osx-arm64/native/libquestpdf_qpdf.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx-arm64/native/libquestpdf_qpdf.dylib"
           },
           "runtimes/osx-arm64/native/libquestpdf_skia.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx-arm64/native/libquestpdf_skia.dylib"
           },
           "runtimes/osx-x64/native/libquestpdf_qpdf.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx-x64/native/libquestpdf_qpdf.dylib"
           },
           "runtimes/osx-x64/native/libquestpdf_skia.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx-x64/native/libquestpdf_skia.dylib"
           },
           "runtimes/win-arm64/native/questpdf_qpdf.dll": {
             "rid": "win-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-arm64/native/questpdf_qpdf.dll"
           },
           "runtimes/win-arm64/native/questpdf_skia.dll": {
             "rid": "win-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-arm64/native/questpdf_skia.dll"
           },
           "runtimes/win-x64/native/questpdf_qpdf.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x64/native/questpdf_qpdf.dll"
           },
           "runtimes/win-x64/native/questpdf_skia.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x64/native/questpdf_skia.dll"
           },
           "runtimes/win-x86/native/questpdf_qpdf.dll": {
             "rid": "win-x86",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x86/native/questpdf_qpdf.dll"
           },
           "runtimes/win-x86/native/questpdf_skia.dll": {
             "rid": "win-x86",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x86/native/questpdf_skia.dll"
           }
         }
       },
@@ -193,7 +218,8 @@
         "runtime": {
           "lib/net5.0/Superpower.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "3.0.0.0"
+            "fileVersion": "3.0.0.0",
+            "localPath": "Superpower.dll"
           }
         }
       }
@@ -233,19 +259,19 @@
       "path": "microsoft.extensions.configuration.abstractions/1.1.2",
       "hashPath": "microsoft.extensions.configuration.abstractions.1.1.2.nupkg.sha512"
     },
-    "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.15": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-3iE7UF7MQkCv1cxzCahz+Y/guQbTqieyxyaWKhrRO91itI9cOKO76OHeQDahqG4MmW5umr3CcCvGmK92lWNlbg==",
-      "path": "microsoft.extensions.dependencyinjection.abstractions/8.0.2",
-      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
+      "sha512": "sha512-KczR2nV7ooeimtZxAawPht/FJUHnX+uoWy7y4pba+iaRQBwUM2NwtiqZg+/FpZDHUf2RkkzveGkhMTWDNzmDUA==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.15",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512"
     },
-    "Microsoft.Extensions.Logging.Abstractions/8.0.2": {
+    "Microsoft.Extensions.Logging.Abstractions/10.0.15": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-nroMDjS7hNBPtkZqVBbSiQaQjWRDxITI8Y7XnDs97rqG3EbzVTNLZQf7bIeUJcaHOV8bca47s1Uxq94+2oGdxA==",
-      "path": "microsoft.extensions.logging.abstractions/8.0.2",
-      "hashPath": "microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512"
+      "sha512": "sha512-s5xzXGWqqlmmThMnQ1rnmL7QLwbluB2JqX9NaK8C9HPuHzN7kfmiddTRbwts5rQssATkh2B18RrofjeUD8g14A==",
+      "path": "microsoft.extensions.logging.abstractions/10.0.15",
+      "hashPath": "microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512"
     },
     "Microsoft.Extensions.Primitives/1.1.1": {
       "type": "package",
@@ -254,12 +280,12 @@
       "path": "microsoft.extensions.primitives/1.1.1",
       "hashPath": "microsoft.extensions.primitives.1.1.1.nupkg.sha512"
     },
-    "MySqlConnector/2.6.2": {
+    "MySqlConnector/3.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-dlTc/tsBa42szdvpj4nrHvQVUb0gsMwR9HT6J0Zz2OSqfP0CdYlGw+qQPqCpbnO97idfvclSjKYtM6y5QaBQaQ==",
-      "path": "mysqlconnector/2.6.2",
-      "hashPath": "mysqlconnector.2.6.2.nupkg.sha512"
+      "sha512": "sha512-ioYpdWl4xa9iVNsnWzIsYUuSr5MJ3KRZJ69QvzQdfDd1ax6s6GDXs65gCTt/eY/fzG4IiYxCgiu5urWUfk3AwQ==",
+      "path": "mysqlconnector/3.0.0",
+      "hashPath": "mysqlconnector.3.0.0.nupkg.sha512"
     },
     "QuestPDF/2026.9.2": {
       "type": "package",

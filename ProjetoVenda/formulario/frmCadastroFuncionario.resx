@@ -118,6 +118,27 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnCadastrar.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        6QAAAOkBVJIUSwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAANbSURBVFhH7ZZt
+        SBMBHMZn9KGgT0FvpDdTIkOz6ENBLxBh2Q2CXgmKiqBXiKjshcoPUVQQElmp5aj5Alp515t5NoI2Wm53
+        NkNzVxEZRGUpZgqaLM0ndtPp/e+23cyPPfB82t3z+91xd8xkMhg02hMgC+cgC68gCx2otfZDKvwNr01G
+        bdkOevyoBUAcfMJxyEIPZAGh1hYCYv5QX9o+oqFkMj3/nwNfVZ4KHE5AkbB2jaoEfMIuDTiSgCJxq4nu
+        jCiQHRMgCy0acDSBQEfjmYBctVkDNSxgk+lezIGv2qqBGhaw+ulezIEsCBqoUQGxAHQv5kCufqCBGhWQ
+        rvfTvZiDN1WXNFCjArXWbroXc/DmSYYGalTAW+SiezEHOD1m4LOrhUcUKAC85Qvp3ogCn7AYsuDXwCMJ
+        1JU8ojv/FMjCFl0JPQGv7XXoPK95GkRzFiTmDkTGDg9TBInZBnf8eDUhSpbZMK7M+f5oS8OztnACf6Qb
+        eOF48m6erXNm4BwFLDLdEBno9DM8TAblaLLMgbEsj91sBb6yHGDh+3Gyug286y08Yh2a3bfx/vldFFY6
+        kZr/CVMuf8PU3O8orTzWpgOl7YVotlBmKCs5pLAc5AA4XBOutSrQ4d1ge0RBkdoOd/xEyjat4pDJcvhJ
+        gbR6Ai77OgqBeHs5DhzKxlf7XM1v8JizVfDMCixlOfgpTK9UIOlKE3o9SSpAp3MWrDnbsXXPBTwrZtHj
+        SqYS7qErv49ElkMrBYUrFVh0Q1KNN/BLsG3veQU+2J37z6DDkTL8uOYgHYhjebgpJFKpwPyCepVAy9M0
+        5Jzdh4NZpxT4qRNHlLvR50kcOk5iPgSvnsdaCohWKjA99zPaX8yhtxjl1zYpAvXcEs1v8CTcUwRYDo0U
+        EK1UIFDbw8MaSLM9HXfzNsJfo34+gjWvN2VySKXjRqonkJ7fiB+udB2QTiWzEzDFmSw8TtBxI9UTCHT1
+        TTs6alK1QPWVN6AmOfjvmeVQSceNNJxAoAuue1EpbEefOEMF7nIrb8BFOCZNCL1+LIc6Om6kkQQGOzvv
+        LTYX8dhTWow1N6vA5H5CWlnXlBB8QOALHTdSIwJ6TbN2raACUT+7eh25QMem/wIqAUsFHtNxIx2JQPzV
+        1t65xb+mD+f/BZvvVgdwd9m1AAAAAElFTkSuQmCC
+</value>
+  </data>
   <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         AAABAAEAAAAAAAEAIABGGgAAFgAAAIlQTkcNChoKAAAADUlIRFIAAAEAAAABAAgGAAAAXHKoZgAAAAFv
