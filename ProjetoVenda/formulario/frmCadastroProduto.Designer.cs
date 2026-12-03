@@ -72,10 +72,9 @@
             panelProduto.Controls.Add(btnAtualizar);
             panelProduto.Controls.Add(btnCadastroProduto);
             panelProduto.Dock = DockStyle.Fill;
-            panelProduto.Location = new Point(3, 4);
-            panelProduto.Margin = new Padding(3, 4, 3, 4);
+            panelProduto.Location = new Point(3, 3);
             panelProduto.Name = "panelProduto";
-            panelProduto.Size = new Size(880, 325);
+            panelProduto.Size = new Size(769, 244);
             panelProduto.TabIndex = 0;
             // 
             // label5
@@ -83,9 +82,9 @@
             label5.AutoSize = true;
             label5.Font = new Font("Franklin Gothic Heavy", 11.25F, FontStyle.Italic, GraphicsUnit.Point, 0);
             label5.ForeColor = Color.DarkSlateBlue;
-            label5.Location = new Point(10, 207);
+            label5.Location = new Point(9, 155);
             label5.Name = "label5";
-            label5.Size = new Size(118, 24);
+            label5.Size = new Size(95, 20);
             label5.TabIndex = 21;
             label5.Text = "Quantidade:";
             // 
@@ -95,9 +94,9 @@
             label2.BackColor = Color.SlateBlue;
             label2.Font = new Font("Franklin Gothic Demi", 9.5F, FontStyle.Italic, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.Lavender;
-            label2.Location = new Point(10, 265);
+            label2.Location = new Point(9, 199);
             label2.Name = "label2";
-            label2.Size = new Size(153, 23);
+            label2.Size = new Size(134, 17);
             label2.TabIndex = 12;
             label2.Text = "Número de linhas:";
             label2.TextAlign = ContentAlignment.TopCenter;
@@ -108,10 +107,9 @@
             cbxQuantidadeItens.DropDownStyle = ComboBoxStyle.DropDownList;
             cbxQuantidadeItens.FormattingEnabled = true;
             cbxQuantidadeItens.Items.AddRange(new object[] { "25", "35", "50", "100" });
-            cbxQuantidadeItens.Location = new Point(10, 292);
-            cbxQuantidadeItens.Margin = new Padding(3, 4, 3, 4);
+            cbxQuantidadeItens.Location = new Point(9, 219);
             cbxQuantidadeItens.Name = "cbxQuantidadeItens";
-            cbxQuantidadeItens.Size = new Size(153, 28);
+            cbxQuantidadeItens.Size = new Size(134, 23);
             cbxQuantidadeItens.TabIndex = 11;
             cbxQuantidadeItens.SelectedIndexChanged += cbxQuantidadeItens_SelectedIndexChanged;
             // 
@@ -120,9 +118,9 @@
             label4.AutoSize = true;
             label4.Font = new Font("Franklin Gothic Heavy", 11.25F, FontStyle.Italic, GraphicsUnit.Point, 0);
             label4.ForeColor = Color.DarkSlateBlue;
-            label4.Location = new Point(17, 149);
+            label4.Location = new Point(15, 112);
             label4.Name = "label4";
-            label4.Size = new Size(65, 24);
+            label4.Size = new Size(54, 20);
             label4.TabIndex = 22;
             label4.Text = "Preço:";
             // 
@@ -131,9 +129,9 @@
             label3.AutoSize = true;
             label3.Font = new Font("Franklin Gothic Heavy", 11.25F, FontStyle.Italic, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.DarkSlateBlue;
-            label3.Location = new Point(17, 91);
+            label3.Location = new Point(15, 68);
             label3.Name = "label3";
-            label3.Size = new Size(70, 24);
+            label3.Size = new Size(58, 20);
             label3.TabIndex = 23;
             label3.Text = "Marca:";
             // 
@@ -142,9 +140,9 @@
             label1.AutoSize = true;
             label1.Font = new Font("Franklin Gothic Heavy", 11.25F, FontStyle.Italic, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.DarkSlateBlue;
-            label1.Location = new Point(10, 36);
+            label1.Location = new Point(9, 27);
             label1.Name = "label1";
-            label1.Size = new Size(104, 24);
+            label1.Size = new Size(84, 20);
             label1.TabIndex = 24;
             label1.Text = "Descrição:";
             // 
@@ -152,33 +150,30 @@
             // 
             txtQuantidade.Anchor = AnchorStyles.Left;
             txtQuantidade.Font = new Font("Microsoft JhengHei UI", 9.5F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtQuantidade.Location = new Point(126, 207);
-            txtQuantidade.Margin = new Padding(3, 4, 3, 4);
+            txtQuantidade.Location = new Point(110, 155);
             txtQuantidade.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             txtQuantidade.Minimum = new decimal(new int[] { 10000, 0, 0, int.MinValue });
             txtQuantidade.Name = "txtQuantidade";
-            txtQuantidade.Size = new Size(174, 28);
+            txtQuantidade.Size = new Size(152, 24);
             txtQuantidade.TabIndex = 17;
             // 
             // txtPreco
             // 
             txtPreco.Anchor = AnchorStyles.Left;
             txtPreco.Font = new Font("Microsoft JhengHei UI", 9.5F);
-            txtPreco.Location = new Point(90, 149);
-            txtPreco.Margin = new Padding(3, 4, 3, 4);
+            txtPreco.Location = new Point(79, 112);
             txtPreco.Name = "txtPreco";
             txtPreco.PlaceholderText = "R$ 000.000,00";
-            txtPreco.Size = new Size(173, 28);
+            txtPreco.Size = new Size(152, 24);
             txtPreco.TabIndex = 16;
             // 
             // txtMarca
             // 
             txtMarca.Anchor = AnchorStyles.Left;
             txtMarca.Font = new Font("Microsoft JhengHei UI", 9.5F);
-            txtMarca.Location = new Point(90, 91);
-            txtMarca.Margin = new Padding(3, 4, 3, 4);
+            txtMarca.Location = new Point(79, 68);
             txtMarca.Name = "txtMarca";
-            txtMarca.Size = new Size(429, 28);
+            txtMarca.Size = new Size(376, 24);
             txtMarca.TabIndex = 15;
             // 
             // btnExcluir
@@ -192,10 +187,9 @@
             btnExcluir.ForeColor = Color.DarkSlateBlue;
             btnExcluir.Image = (Image)resources.GetObject("btnExcluir.Image");
             btnExcluir.ImageAlign = ContentAlignment.MiddleLeft;
-            btnExcluir.Location = new Point(611, 168);
-            btnExcluir.Margin = new Padding(3, 4, 3, 4);
+            btnExcluir.Location = new Point(534, 126);
             btnExcluir.Name = "btnExcluir";
-            btnExcluir.Size = new Size(211, 52);
+            btnExcluir.Size = new Size(185, 39);
             btnExcluir.TabIndex = 20;
             btnExcluir.Text = "Excluir";
             btnExcluir.TextAlign = ContentAlignment.MiddleRight;
@@ -205,10 +199,9 @@
             // txtNome
             // 
             txtNome.Font = new Font("Microsoft JhengHei UI", 9.5F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtNome.Location = new Point(113, 35);
-            txtNome.Margin = new Padding(3, 4, 3, 4);
+            txtNome.Location = new Point(99, 26);
             txtNome.Name = "txtNome";
-            txtNome.Size = new Size(429, 28);
+            txtNome.Size = new Size(376, 24);
             txtNome.TabIndex = 14;
             // 
             // btnAtualizar
@@ -222,10 +215,9 @@
             btnAtualizar.ForeColor = Color.DarkSlateBlue;
             btnAtualizar.Image = (Image)resources.GetObject("btnAtualizar.Image");
             btnAtualizar.ImageAlign = ContentAlignment.MiddleLeft;
-            btnAtualizar.Location = new Point(611, 91);
-            btnAtualizar.Margin = new Padding(3, 4, 3, 4);
+            btnAtualizar.Location = new Point(534, 68);
             btnAtualizar.Name = "btnAtualizar";
-            btnAtualizar.Size = new Size(211, 52);
+            btnAtualizar.Size = new Size(185, 39);
             btnAtualizar.TabIndex = 19;
             btnAtualizar.Text = "Atualizar";
             btnAtualizar.TextAlign = ContentAlignment.MiddleRight;
@@ -243,10 +235,9 @@
             btnCadastroProduto.ForeColor = Color.DarkSlateBlue;
             btnCadastroProduto.Image = (Image)resources.GetObject("btnCadastroProduto.Image");
             btnCadastroProduto.ImageAlign = ContentAlignment.MiddleLeft;
-            btnCadastroProduto.Location = new Point(611, 24);
-            btnCadastroProduto.Margin = new Padding(3, 4, 3, 4);
+            btnCadastroProduto.Location = new Point(534, 18);
             btnCadastroProduto.Name = "btnCadastroProduto";
-            btnCadastroProduto.Size = new Size(211, 52);
+            btnCadastroProduto.Size = new Size(185, 39);
             btnCadastroProduto.TabIndex = 18;
             btnCadastroProduto.Text = "Cadastrar Produto";
             btnCadastroProduto.TextAlign = ContentAlignment.MiddleRight;
@@ -262,14 +253,14 @@
             dgvProdutos.BackgroundColor = Color.GhostWhite;
             dgvProdutos.BorderStyle = BorderStyle.Fixed3D;
             dgvProdutos.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvProdutos.Location = new Point(21, 353);
-            dgvProdutos.Margin = new Padding(21, 20, 17, 24);
+            dgvProdutos.Location = new Point(18, 265);
+            dgvProdutos.Margin = new Padding(18, 15, 15, 18);
             dgvProdutos.MultiSelect = false;
             dgvProdutos.Name = "dgvProdutos";
             dgvProdutos.ReadOnly = true;
             dgvProdutos.RowHeadersWidth = 51;
             dgvProdutos.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvProdutos.Size = new Size(848, 527);
+            dgvProdutos.Size = new Size(742, 395);
             dgvProdutos.TabIndex = 6;
             dgvProdutos.CellDoubleClick += dgvProdutos_CellDoubleClick;
             // 
@@ -282,15 +273,14 @@
             tbpProduto.Controls.Add(panelProduto, 0, 0);
             tbpProduto.Dock = DockStyle.Fill;
             tbpProduto.Location = new Point(0, 0);
-            tbpProduto.Margin = new Padding(3, 4, 3, 4);
             tbpProduto.Name = "tbpProduto";
             tbpProduto.RowCount = 3;
-            tbpProduto.RowStyles.Add(new RowStyle(SizeType.Absolute, 333F));
+            tbpProduto.RowStyles.Add(new RowStyle(SizeType.Absolute, 250F));
             tbpProduto.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
-            tbpProduto.RowStyles.Add(new RowStyle(SizeType.Absolute, 107F));
-            tbpProduto.RowStyles.Add(new RowStyle(SizeType.Absolute, 27F));
-            tbpProduto.RowStyles.Add(new RowStyle(SizeType.Absolute, 27F));
-            tbpProduto.Size = new Size(886, 1011);
+            tbpProduto.RowStyles.Add(new RowStyle(SizeType.Absolute, 80F));
+            tbpProduto.RowStyles.Add(new RowStyle(SizeType.Absolute, 20F));
+            tbpProduto.RowStyles.Add(new RowStyle(SizeType.Absolute, 20F));
+            tbpProduto.Size = new Size(775, 758);
             tbpProduto.TabIndex = 13;
             // 
             // panelProdutoBaixo
@@ -300,20 +290,18 @@
             panelProdutoBaixo.Controls.Add(lblPaginas);
             panelProdutoBaixo.Controls.Add(btnProximo);
             panelProdutoBaixo.Dock = DockStyle.Fill;
-            panelProdutoBaixo.Location = new Point(3, 908);
-            panelProdutoBaixo.Margin = new Padding(3, 4, 3, 4);
+            panelProdutoBaixo.Location = new Point(3, 681);
             panelProdutoBaixo.Name = "panelProdutoBaixo";
-            panelProdutoBaixo.Size = new Size(880, 99);
+            panelProdutoBaixo.Size = new Size(769, 74);
             panelProdutoBaixo.TabIndex = 7;
             // 
             // btnAnterior
             // 
             btnAnterior.Font = new Font("Cascadia Code SemiLight", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnAnterior.ForeColor = Color.DarkSlateBlue;
-            btnAnterior.Location = new Point(17, 29);
-            btnAnterior.Margin = new Padding(3, 4, 3, 4);
+            btnAnterior.Location = new Point(15, 22);
             btnAnterior.Name = "btnAnterior";
-            btnAnterior.Size = new Size(141, 41);
+            btnAnterior.Size = new Size(123, 31);
             btnAnterior.TabIndex = 16;
             btnAnterior.Text = "<- Anterior";
             btnAnterior.UseVisualStyleBackColor = true;
@@ -324,9 +312,9 @@
             lblPaginas.Anchor = AnchorStyles.Top;
             lblPaginas.Font = new Font("Cascadia Code SemiLight", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lblPaginas.ForeColor = Color.Lavender;
-            lblPaginas.Location = new Point(236, 27);
+            lblPaginas.Location = new Point(205, 20);
             lblPaginas.Name = "lblPaginas";
-            lblPaginas.Size = new Size(439, 44);
+            lblPaginas.Size = new Size(384, 33);
             lblPaginas.TabIndex = 10;
             lblPaginas.Text = "Página: 1 de 5";
             lblPaginas.TextAlign = ContentAlignment.MiddleCenter;
@@ -336,10 +324,9 @@
             btnProximo.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             btnProximo.Font = new Font("Cascadia Code SemiLight", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnProximo.ForeColor = Color.DarkSlateBlue;
-            btnProximo.Location = new Point(736, 29);
-            btnProximo.Margin = new Padding(3, 4, 3, 4);
+            btnProximo.Location = new Point(643, 22);
             btnProximo.Name = "btnProximo";
-            btnProximo.Size = new Size(141, 41);
+            btnProximo.Size = new Size(123, 31);
             btnProximo.TabIndex = 10;
             btnProximo.Text = "Próximo ->";
             btnProximo.UseVisualStyleBackColor = true;
@@ -347,13 +334,12 @@
             // 
             // frmCadastroProduto
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Lavender;
-            ClientSize = new Size(886, 1011);
+            ClientSize = new Size(775, 758);
             Controls.Add(tbpProduto);
             Icon = (Icon)resources.GetObject("$this.Icon");
-            Margin = new Padding(3, 4, 3, 4);
             Name = "frmCadastroProduto";
             Text = "Cadastro de Produtos";
             Load += frmCadastroProduto_Load;

@@ -36,7 +36,7 @@ namespace ProjetoVenda.formulario
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Data Inválida");
+                MessageBox.Show("Data Inválida, Digite uma Data Válida!");
             }
 
         }

@@ -386,9 +386,9 @@ Votorantim/SP - CEP: 00000-00").FontSize(5.5f);
                             linha.RelativeItem().Text($"Gerado em: {data:dd/MM/yyyy HH:mm:ss}");
                             linha.RelativeItem().Text(texto =>
                             {
-                                texto.Span("Pagina");
+                                texto.Span("Pagina").Italic();
                                 texto.CurrentPageNumber();
-                                texto.Span(" de ");
+                                texto.Span(" de ").Italic();
                                 texto.TotalPages();
 
                             });

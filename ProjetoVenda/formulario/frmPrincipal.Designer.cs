@@ -50,9 +50,9 @@
             // 
             lblUsername.BackColor = Color.GhostWhite;
             lblUsername.Font = new Font("Microsoft JhengHei UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblUsername.Location = new Point(150, 39);
+            lblUsername.Location = new Point(131, 29);
             lblUsername.Name = "lblUsername";
-            lblUsername.Size = new Size(192, 25);
+            lblUsername.Size = new Size(168, 19);
             lblUsername.TabIndex = 0;
             lblUsername.Text = "Nome do usuário";
             lblUsername.TextAlign = ContentAlignment.TopCenter;
@@ -67,10 +67,9 @@
             btnCadFuncionario.ForeColor = Color.Lavender;
             btnCadFuncionario.Image = Properties.Resources.funcionariosCad;
             btnCadFuncionario.ImageAlign = ContentAlignment.MiddleLeft;
-            btnCadFuncionario.Location = new Point(93, 396);
-            btnCadFuncionario.Margin = new Padding(3, 4, 3, 4);
+            btnCadFuncionario.Location = new Point(81, 297);
             btnCadFuncionario.Name = "btnCadFuncionario";
-            btnCadFuncionario.Size = new Size(270, 68);
+            btnCadFuncionario.Size = new Size(236, 51);
             btnCadFuncionario.TabIndex = 2;
             btnCadFuncionario.Text = "Cadastrar Funcionário";
             btnCadFuncionario.TextAlign = ContentAlignment.MiddleRight;
@@ -88,10 +87,9 @@
             btnCadastrarProduto.ForeColor = Color.Lavender;
             btnCadastrarProduto.Image = Properties.Resources.Produtos__2_;
             btnCadastrarProduto.ImageAlign = ContentAlignment.MiddleLeft;
-            btnCadastrarProduto.Location = new Point(93, 294);
-            btnCadastrarProduto.Margin = new Padding(3, 4, 3, 4);
+            btnCadastrarProduto.Location = new Point(81, 220);
             btnCadastrarProduto.Name = "btnCadastrarProduto";
-            btnCadastrarProduto.Size = new Size(270, 66);
+            btnCadastrarProduto.Size = new Size(236, 50);
             btnCadastrarProduto.TabIndex = 1;
             btnCadastrarProduto.Text = "Cadastrar Produto";
             btnCadastrarProduto.TextAlign = ContentAlignment.MiddleRight;
@@ -111,19 +109,17 @@
             panel2.Controls.Add(lblUsername);
             panel2.Dock = DockStyle.Right;
             panel2.ForeColor = SystemColors.ActiveCaptionText;
-            panel2.Location = new Point(920, 0);
-            panel2.Margin = new Padding(3, 4, 3, 4);
+            panel2.Location = new Point(805, 0);
             panel2.Name = "panel2";
-            panel2.Size = new Size(433, 1175);
+            panel2.Size = new Size(379, 796);
             panel2.TabIndex = 3;
             // 
             // pictureBox1
             // 
             pictureBox1.Image = Properties.Resources.funcionario__2_;
-            pictureBox1.Location = new Point(66, 39);
-            pictureBox1.Margin = new Padding(3, 4, 3, 4);
+            pictureBox1.Location = new Point(58, 29);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(77, 79);
+            pictureBox1.Size = new Size(67, 59);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 6;
             pictureBox1.TabStop = false;
@@ -138,10 +134,9 @@
             btnRelatorioMensal.ForeColor = Color.Lavender;
             btnRelatorioMensal.Image = (Image)resources.GetObject("btnRelatorioMensal.Image");
             btnRelatorioMensal.ImageAlign = ContentAlignment.MiddleLeft;
-            btnRelatorioMensal.Location = new Point(93, 606);
-            btnRelatorioMensal.Margin = new Padding(3, 4, 3, 4);
+            btnRelatorioMensal.Location = new Point(81, 454);
             btnRelatorioMensal.Name = "btnRelatorioMensal";
-            btnRelatorioMensal.Size = new Size(270, 68);
+            btnRelatorioMensal.Size = new Size(236, 51);
             btnRelatorioMensal.TabIndex = 3;
             btnRelatorioMensal.Text = "Relatório Mensal";
             btnRelatorioMensal.TextAlign = ContentAlignment.MiddleRight;
@@ -158,10 +153,9 @@
             btnCadastroVenda.ForeColor = Color.Lavender;
             btnCadastroVenda.Image = Properties.Resources.vendas;
             btnCadastroVenda.ImageAlign = ContentAlignment.MiddleLeft;
-            btnCadastroVenda.Location = new Point(93, 504);
-            btnCadastroVenda.Margin = new Padding(3, 4, 3, 4);
+            btnCadastroVenda.Location = new Point(81, 378);
             btnCadastroVenda.Name = "btnCadastroVenda";
-            btnCadastroVenda.Size = new Size(270, 68);
+            btnCadastroVenda.Size = new Size(236, 51);
             btnCadastroVenda.TabIndex = 3;
             btnCadastroVenda.Text = "Cadastrar Venda";
             btnCadastroVenda.TextAlign = ContentAlignment.MiddleRight;
@@ -170,10 +164,9 @@
             // 
             // btnPerfilUsuario
             // 
-            btnPerfilUsuario.Location = new Point(150, 68);
-            btnPerfilUsuario.Margin = new Padding(3, 4, 3, 4);
+            btnPerfilUsuario.Location = new Point(131, 51);
             btnPerfilUsuario.Name = "btnPerfilUsuario";
-            btnPerfilUsuario.Size = new Size(192, 49);
+            btnPerfilUsuario.Size = new Size(168, 37);
             btnPerfilUsuario.TabIndex = 4;
             btnPerfilUsuario.Text = "Perfil do Usuário";
             btnPerfilUsuario.UseVisualStyleBackColor = true;
@@ -183,10 +176,9 @@
             // 
             btnSair.Image = Properties.Resources.sair;
             btnSair.ImageAlign = ContentAlignment.MiddleLeft;
-            btnSair.Location = new Point(150, 1056);
-            btnSair.Margin = new Padding(3, 4, 3, 4);
+            btnSair.Location = new Point(131, 712);
             btnSair.Name = "btnSair";
-            btnSair.Size = new Size(166, 49);
+            btnSair.Size = new Size(145, 37);
             btnSair.TabIndex = 5;
             btnSair.Text = "Sair do Sistema";
             btnSair.TextAlign = ContentAlignment.MiddleRight;
@@ -198,9 +190,8 @@
             panel1.Controls.Add(lblTitulo);
             panel1.Dock = DockStyle.Top;
             panel1.Location = new Point(0, 0);
-            panel1.Margin = new Padding(3, 4, 3, 4);
             panel1.Name = "panel1";
-            panel1.Size = new Size(920, 149);
+            panel1.Size = new Size(805, 112);
             panel1.TabIndex = 4;
             // 
             // lblTitulo
@@ -211,7 +202,7 @@
             lblTitulo.ForeColor = Color.Lavender;
             lblTitulo.Location = new Point(0, 0);
             lblTitulo.Name = "lblTitulo";
-            lblTitulo.Size = new Size(920, 149);
+            lblTitulo.Size = new Size(805, 112);
             lblTitulo.TabIndex = 0;
             lblTitulo.Text = "Título da tela";
             lblTitulo.TextAlign = ContentAlignment.MiddleCenter;
@@ -219,24 +210,22 @@
             // painelPrincipal
             // 
             painelPrincipal.Dock = DockStyle.Fill;
-            painelPrincipal.Location = new Point(0, 149);
-            painelPrincipal.Margin = new Padding(3, 4, 3, 4);
+            painelPrincipal.Location = new Point(0, 112);
             painelPrincipal.Name = "painelPrincipal";
-            painelPrincipal.Size = new Size(920, 1026);
+            painelPrincipal.Size = new Size(805, 684);
             painelPrincipal.TabIndex = 5;
             // 
             // frmPrincipal
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Lavender;
-            ClientSize = new Size(1353, 1175);
+            ClientSize = new Size(1184, 796);
             Controls.Add(painelPrincipal);
             Controls.Add(panel1);
             Controls.Add(panel2);
             Icon = (Icon)resources.GetObject("$this.Icon");
-            Margin = new Padding(3, 4, 3, 4);
-            MinimumSize = new Size(1369, 1138);
+            MinimumSize = new Size(1200, 782);
             Name = "frmPrincipal";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Tela Inicial";
